@@ -13,7 +13,7 @@ Most MCP bridges in CAD/AEC focus on *generating* geometry. `physgate` sits at t
 
 ## Install
 
-Download a prebuilt archive from [Releases](https://github.com/moaminmo/physgate/releases) (Linux `x86_64`, macOS `arm64`, Windows `x86_64` with `SHA256SUMS.txt`), or install from source with Rust (edition 2024):
+Download a prebuilt archive from [Releases](https://github.com/moaminmo/physgate/releases) (Linux `x86_64` and Windows `x86_64` with `SHA256SUMS.txt`), or install from source on any platform (including macOS `arm64`) with Rust (edition 2024):
 
 ```sh
 cargo install --git https://github.com/moaminmo/physgate.git --locked
