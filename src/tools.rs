@@ -723,11 +723,10 @@ fn opt_vec3(args: &Value, key: &str) -> Result<Option<[f64; 3]>, String> {
 fn opt_str_vec(args: &Value, key: &str) -> Vec<String> {
     args.get(key)
         .and_then(Value::as_array)
-        .map(|arr| {
+        .map_or_else(Vec::new, |arr| {
             arr.iter()
                 .filter_map(Value::as_str)
                 .map(str::to_owned)
                 .collect()
         })
-        .unwrap_or_default()
 }
