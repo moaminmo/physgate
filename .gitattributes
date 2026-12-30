@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.rs text diff=rust
+*.toml text
+*.yml text
+*.md text
+*.gcode text
+*.json text
+*.stl text
+*.gif binary
+*.png binary

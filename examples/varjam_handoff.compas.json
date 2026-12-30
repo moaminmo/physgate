@@ -1,0 +1,12 @@
+{
+  "schema": "varjam-compas-fab-handoff/1",
+  "units": "millimeters",
+  "frames": [
+    { "point": [0, 0, 9.5], "xaxis": [1, 0, 0], "yaxis": [0, 1, 0], "layer": 0, "extrusion": false, "seam": true, "speed": 100, "bead_width": 40, "bead_height": 9.5 },
+    { "point": [600, 0, 9.5], "xaxis": [1, 0, 0], "yaxis": [0, 1, 0], "layer": 0, "extrusion": true, "seam": false, "speed": 100, "bead_width": 40, "bead_height": 9.5 },
+    { "point": [600, 0, 19.0], "xaxis": [-1, 0, 0], "yaxis": [0, -1, 0], "layer": 1, "extrusion": false, "seam": true, "speed": 100, "bead_width": 40, "bead_height": 9.5 },
+    { "point": [0, 0, 19.0], "xaxis": [-1, 0, 0], "yaxis": [0, -1, 0], "layer": 1, "extrusion": true, "seam": false, "speed": 100, "bead_width": 40, "bead_height": 9.5 },
+    { "point": [0, 0, 28.5], "xaxis": [1, 0, 0], "yaxis": [0, 1, 0], "layer": 2, "extrusion": false, "seam": true, "speed": 100, "bead_width": 40, "bead_height": 9.5 },
+    { "point": [600, 0, 28.5], "xaxis": [1, 0, 0], "yaxis": [0, 1, 0], "layer": 2, "extrusion": true, "seam": false, "speed": 100, "bead_width": 40, "bead_height": 9.5 }
+  ]
+}

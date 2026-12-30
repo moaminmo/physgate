@@ -1,0 +1,31 @@
+[package]
+name = "physgate"
+version = "0.1.0"
+edition = "2024"
+authors = ["moaminmo"]
+license = "MIT"
+repository = "https://github.com/moaminmo/physgate"
+readme = "README.md"
+description = "Headless physics-gate MCP server and CLI for robotic fabrication, 3D printing, mesh preflight, and G-code auto-repair."
+keywords = ["mcp", "3d-printing", "robotics", "gcode", "fabrication"]
+categories = ["command-line-utilities", "science", "simulation"]
+
+[dependencies]
+beadcheck = { git = "https://github.com/moaminmo/beadcheck.git", tag = "v0.2.0" }
+clap = { version = "4.6.10", features = ["derive"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+module_name_repetitions = "allow"
+cast_precision_loss = "allow"
+cast_possible_truncation = "allow"
+cast_sign_loss = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
